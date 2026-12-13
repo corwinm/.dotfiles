@@ -34,6 +34,7 @@ Run `stow` for all dotfiles:
 ```sh
 stow zsh
 stow tmux
+stow rex
 stow nvim
 stow sesh
 stow wezterm
