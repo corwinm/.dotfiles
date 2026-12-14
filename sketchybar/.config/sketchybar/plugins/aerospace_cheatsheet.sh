@@ -39,7 +39,7 @@ case "$mode" in
   *)
     mode="main"
     keys=("✦ T" "✦ B" "✦ D" "✦ M" "✦ V" "✦ S" "✦ P" "✦ F" "✦ R" "✦ G" "✦ Q" "✦ L" "✦ O" "✦ C" "✦ Y" "✦ A" "✦ W" "✦ 1–9")
-    labels=("Ghostty" "Google Chrome" "Discord" "Messages" "Visual Studio Code" "System Settings" "Bitwarden" "Finder" "Preview" "Coding-agent menu" "Waiting-agent menu" "Slack" "Microsoft Outlook" "Microsoft Teams" "Organize work apps" "Enter agent mode" "Enter window mode" "Switch workspace")
+    labels=("Rex" "Google Chrome" "Discord" "Messages" "Visual Studio Code" "System Settings" "Bitwarden" "Finder" "Preview" "Coding-agent menu" "Waiting-agent menu" "Slack" "Microsoft Outlook" "Microsoft Teams" "Organize work apps" "Enter agent mode" "Enter window mode" "Switch workspace")
     ;;
 esac
 

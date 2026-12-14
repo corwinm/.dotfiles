@@ -9,7 +9,7 @@ index="${2:--1}"
 sketchybar --set aerospace_mode popup.drawing=off
 
 case "$mode:$index" in
-  main:0) open -a "Ghostty" ;;
+  main:0) open -a "Rex" ;;
   main:1) open -a "Google Chrome" ;;
   main:2) open -a "Discord" ;;
   main:3) open -a "Messages" ;;

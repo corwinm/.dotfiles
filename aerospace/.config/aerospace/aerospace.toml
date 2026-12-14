@@ -36,7 +36,7 @@ persistent-workspaces = ['1', '2', '3', '4', '5', '6', '7', '8', '9']
 # Route newly opened app windows to their task-specific workspaces.
 on-window-detected = [
     { if = 'test %{app-bundle-id} = com.google.Chrome', run = 'move-node-to-workspace 1' },
-    { if = 'test %{app-bundle-id} = com.mitchellh.ghostty', run = 'move-node-to-workspace 2' },
+    { if = 'test %{app-bundle-id} = com.mitchellh.ghostty || test %{app-bundle-id} = com.superlogical.rex', run = 'move-node-to-workspace 2' },
     { if = 'test %{app-bundle-id} = com.hnc.Discord || test %{app-bundle-id} = com.apple.MobileSMS || test %{app-bundle-id} = com.openai.codex', run = 'move-node-to-workspace 3' },
     { if = 'test %{app-bundle-id} = com.tinyspeck.slackmacgap', run = 'move-node-to-workspace 6' },
 ]
@@ -68,7 +68,7 @@ outer.right = 8
 
 [mode.main.binding]
 # App launch/focus shortcuts.
-cmd-alt-ctrl-shift-t = ['exec-and-forget sketchybar --set aerospace_mode popup.drawing=off', 'exec-and-forget open -a "Ghostty"']
+cmd-alt-ctrl-shift-t = ['exec-and-forget sketchybar --set aerospace_mode popup.drawing=off', 'exec-and-forget open -a "Rex"']
 cmd-alt-ctrl-shift-b = ['exec-and-forget sketchybar --set aerospace_mode popup.drawing=off', 'exec-and-forget open -a "Google Chrome"']
 cmd-alt-ctrl-shift-d = ['exec-and-forget sketchybar --set aerospace_mode popup.drawing=off', 'exec-and-forget open -a "Discord"']
 cmd-alt-ctrl-shift-m = ['exec-and-forget sketchybar --set aerospace_mode popup.drawing=off', 'exec-and-forget open -a "Messages"']
