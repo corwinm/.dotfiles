@@ -138,7 +138,7 @@ t = [
     'exec-and-forget sketchybar --trigger aerospace_mode_change MODE=main',
     'exec-and-forget sketchybar --set aerospace_mode popup.drawing=off',
     'mode main',
-    'exec-and-forget open -a "T3 Code (Alpha)"',
+    'exec-and-forget open -a "T3 Code (Beta)"',
 ]
 
 1 = 'exec-and-forget /bin/bash -lc "CODING_AGENTS_TMUX_FOCUS_COMMAND=\"open -a Ghostty\" exec $HOME/.tmux/plugins/coding-agents-tmux/integrations/external/focus-and-switch-index.sh 1"'
